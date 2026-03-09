@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+  <meta name="generator" content="Hugo 0.72.0">
+  <title>Album example · Bootstrap</title>
+
+  <link rel="canonical" href="https://v5.getbootstrap.com/docs/5.0/examples/album/">
+
+  <link rel="stylesheet" href="css/Album.css">
+
+  <!-- Bootstrap core CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+    integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+
+  <header>
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Ropa-Joni</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse"
+          aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav mr-auto mb-2 mb-md-0">
+            <li class="nav-item active">
+              <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="album.html">Album de Productos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="bashboard.html" tabindex="-1" aria-disabled="true">Dashboard</a>
+            </li>
+          </ul>
+          <form class="d-flex">
+            <input class="form-control mr-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="py-5 text-center container">
+      <div class="row py-lg-5">
+        <div class="col-lg-6 col-md-8 mx-auto">
+          <h1 class="font-weight-light">Album de Prendas</h1>
+          <p class="lead text-muted">Explora nuestra colección de ropa diseñada para combinar estilo, comodidad y
+            calidad. En esta sección encontrarás diferentes prendas pensadas para adaptarse a distintos gustos y
+            ocasiones, desde estilos casuales hasta opciones más elegantes. Cada producto ha sido seleccionado
+            cuidadosamente para ofrecer moda moderna a precios accesibles.</p>
+          <p>
+            <a href="#" class="btn btn-primary my-2"> Ver mas Productos</a>
+            <a href="#" class="btn btn-secondary my-2"> Disable </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="album py-5 bg-light">
+      <div class="container">
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+                <defs>
+                  <pattern id="alb1" width="100%" height="225" patternUnits="userSpaceOnUse">
+                    <image href="img/Album/1.jpg" width="100%" height="225" />
+                  </pattern>
+                </defs>
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="url(#alb1)" />
+              </svg>
+
+              <div class="card-body">
+                <p class="card-text">Camiseta cómoda y ligera, ideal para el uso diario. Está confeccionada con tela
+                  suave y transpirable que brinda frescura durante todo el día. Su diseño moderno permite combinarla
+                  fácilmente con jeans o pantalones casuales, siendo una excelente opción para salidas informales.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-muted">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg class="bd-placeholder-img card-img-top" width="100%" height="220" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+
+                 <defs>
+                  <pattern id="alb2" width="100%" height="220" patternUnits="userSpaceOnUse">
+                    <image href="img/Album/2.jpg" width="100%" height="220" />
+                  </pattern>
+                </defs>
+
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="url(#alb2)" />
+              </svg>
+
+              <div class="card-body">
+                <p class="card-text">Chaqueta moderna diseñada para brindar estilo y protección en climas frescos. Está
+                  elaborada con materiales resistentes y cómodos que permiten libertad de movimiento. Su diseño versátil
+                  la convierte en una prenda ideal para combinar con diferentes estilos de ropa.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-muted">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+
+              <defs>
+                  <pattern id="alb3" width="100%" height="225" patternUnits="userSpaceOnUse">
+                    <image href="img/Album/3.jpg" width="100%" height="225" />
+                  </pattern>
+                </defs>
+                
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="url(#alb3)" />
+              </svg>
+
+              <div class="card-body">
+                <p class="card-text">Jeans fabricados con mezclilla de buena calidad que ofrecen durabilidad y
+                  comodidad. Su diseño clásico permite utilizarlos en diferentes ocasiones, ya sea para un estilo casual
+                  o más elegante. Son fáciles de combinar con camisetas, camisas o chaquetas.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-muted">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+
+              <defs>
+                  <pattern id="alb4" width="100%" height="225" patternUnits="userSpaceOnUse">
+                    <image href="img/Album/4.jpg" width="100%" height="225" />
+                  </pattern>
+                </defs>
+
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="url(#alb4)" />
+              </svg>
+
+              <div class="card-body">
+                <p class="card-text">Vestido diseñado para ocasiones especiales o eventos formales. Su corte moderno y
+                  su tela ligera brindan comodidad y un estilo sofisticado. Es una prenda ideal para quienes buscan un
+                  look elegante sin perder la comodidad durante el uso.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-muted">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+
+              <defs>
+                  <pattern id="alb5" width="100%" height="225" patternUnits="userSpaceOnUse">
+                    <image href="img/Album/5.png" width="100%" height="225" />
+                  </pattern>
+                </defs>
+
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="url(#alb5)" />
+              </svg>
+
+              <div class="card-body">
+                <p class="card-text">Sudadera cómoda y cálida, perfecta para un estilo relajado o actividades al aire
+                  libre. Está elaborada con materiales suaves que brindan abrigo y comodidad. Su diseño moderno la hace
+                  ideal para combinar con ropa deportiva o casual.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-muted">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+
+                <defs>
+                  <pattern id="alb6" width="100%" height="225" patternUnits="userSpaceOnUse">
+                    <image href="img/Album/6.jpg" width="100%" height="225" />
+                  </pattern>
+                </defs>
+
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="url(#alb6)" />
+              </svg>
+
+              <div class="card-body">
+                <p class="card-text">Camisa elegante pensada para ocasiones formales o ambientes profesionales. Está
+                  confeccionada con tela de calidad que brinda comodidad durante todo el día. Su diseño clásico permite
+                  combinarla fácilmente con pantalones de vestir o jeans.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-muted">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+
+              <defs>
+                  <pattern id="alb7" width="100%" height="225" patternUnits="userSpaceOnUse">
+                    <image href="img/Album/7.jpg" width="100%" height="225" />
+                  </pattern>
+                </defs>
+
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="url(#alb7)" />
+              </svg>
+
+              <div class="card-body">
+                <p class="card-text">Blusa fresca y moderna, ideal para un look casual y femenino. Está confeccionada
+                  con tela ligera que brinda comodidad durante el día. Su diseño estampado le da un toque llamativo y
+                  versátil, perfecto para combinar con jeans, faldas o pantalones.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-muted">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+
+              <defs>
+                  <pattern id="alb8" width="100%" height="225" patternUnits="userSpaceOnUse">
+                    <image href="img/Album/8.jpg" width="100%" height="225" />
+                  </pattern>
+                </defs>
+
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="url(#alb8)" />
+              </svg>
+
+              <div class="card-body">
+                <p class="card-text">Pantalón cómodo y práctico, diseñado para adaptarse a diferentes ocasiones. Está
+                  elaborado con materiales suaves y resistentes que permiten libertad de movimiento. Su estilo sencillo
+                  y moderno hace que sea fácil de combinar con camisetas, camisas o sudaderas.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-muted">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+
+              <defs>
+                  <pattern id="alb9" width="100%" height="225" patternUnits="userSpaceOnUse">
+                    <image href="img/Album/9.jpg" width="100%" height="225" />
+                  </pattern>
+                </defs>
+                
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="url(#alb9)" />
+              </svg>
+
+              <div class="card-body">
+                <p class="card-text">Falda versátil y elegante, ideal para crear outfits juveniles y cómodos. Está
+                  confeccionada con tela ligera de buena calidad que ofrece un ajuste agradable. Su diseño moderno
+                  permite usarla tanto en salidas casuales como en ocasiones un poco más especiales.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-muted">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="text-muted py-5">
+    <div class="container">
+      <p class="float-right mb-1">
+        <a href="#">Back to top</a>
+      </p>
+      <p class="mb-1">Album example is &copy; Bootstrap, but please download and customize it for yourself!</p>
+      <p class="mb-0">New to Bootstrap? <a href="/">Visit the homepage</a> or read our <a
+          href="/docs/5.0/getting-started/introduction/">getting started guide</a>.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

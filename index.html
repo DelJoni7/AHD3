@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+  <meta name="generator" content="Hugo 0.72.0">
+  <title>Carousel Template · Bootstrap</title>
+
+  <link rel="canonical" href="https://v5.getbootstrap.com/docs/5.0/examples/carousel/">
+
+  <link rel="stylesheet" href="css/style1.css">
+
+  <!-- Bootstrap core CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+    integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+
+  <!-- Custom styles for this template -->
+  <link href="carousel.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Ropa-Joni</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse"
+          aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav mr-auto mb-2 mb-md-0">
+            <li class="nav-item active">
+              <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="album.html">Album de Productos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="bashboard.html" tabindex="-1" aria-disabled="true">Dashboard</a>
+            </li>
+          </ul>
+          <form class="d-flex">
+            <input class="form-control mr-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#myCarousel" data-slide-to="1"></li>
+        <li data-target="#myCarousel" data-slide-to="2"></li>
+      </ol>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <defs>
+              <pattern id="img1" width="100%" height="100%">
+                <img src="img/1.jpg " alt="fondo" class="responsivo">
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#img1)" />
+          </svg>
+
+          <div class="container" class="alin">
+            <div class="carousel-caption text-left">
+              <h1>Compras en Linea Seguras con solo iniciar sesion</h1>
+              <p> Nuestra plataforma cuenta con sistemas de seguridad que protegen la información de nuestros clientes durante el proceso de compra. Utilizamos métodos de pago confiables y tecnología de protección de datos para garantizar transacciones seguras. De esta manera, los clientes pueden realizar sus pedidos con total confianza.</p>
+              <p><a class="btn btn-lg btn-primary" href="#" role="button">Iniciar Sesion</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <defs>
+              <pattern id="img1" width="100%" height="100%">
+                <img src="img/2.png " alt="fondo">
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="#777" />
+          </svg>
+
+          <div class="container">
+            <div class="carousel-caption">
+              <h1>Acerca de Nosotros</h1>
+              <p>Somos una tienda en línea dedicada a la venta de ropa moderna para diferentes estilos y ocasiones. Nuestro objetivo es ofrecer prendas que combinen calidad, comodidad y buen diseño. Trabajamos para que cada cliente encuentre ropa que se adapte a su personalidad y pueda comprar desde cualquier lugar de manera fácil y segura.</p>
+              <p><a class="btn btn-lg btn-primary" href="#" role="button">Leer Mas</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <defs>
+              <pattern id="img1" width="100%" height="100%">
+                <img src="img/3.jpg " alt="fondo">
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="#777" />
+          </svg>
+
+          <div class="container">
+            <div class="carousel-caption text-right">
+              <h1>Nuestra Galeria</h1>
+              <p> El álbum de compras es una sección donde los clientes pueden ver una colección de productos disponibles en la tienda. En este espacio se muestran diferentes prendas organizadas por categorías, estilos o temporadas. Esto permite explorar fácilmente las opciones disponibles y seleccionar los productos que se desean comprar.</p>
+              <p><a class="btn btn-lg btn-primary" href="album.html" role="button">Ir a Galeria</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#myCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+      <a class="carousel-control-next" href="#myCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+
+
+    <!-- Marketing messaging and featurettes
+  ================================================== -->
+    <!-- Wrap the rest of the page in another container to center all the content. -->
+
+    <div class="container marketing">
+
+      <!-- Three columns of text below the carousel -->
+      <div class="row">
+        <div class="col-lg-4">
+          <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg"
+            aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <defs>
+              <pattern id="img2" width="140" height="140" patternUnits="userSpaceOnUse">
+                <image href="img/Mision.jpg" width="140" height="140" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#img2)" />
+          </svg>
+
+          <h2>Mision</h2>
+          <p>Nuestra misión es ofrecer prendas de vestir modernas y cómodas a través de una plataforma en línea segura y fácil de usar. Nos comprometemos a brindar productos de calidad, buen servicio al cliente y una experiencia de compra agradable para cada persona que visite nuestra tienda.</p>
+          <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+        </div><!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+          <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg"
+            aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <defs>
+              <pattern id="img3" width="140" height="140" patternUnits="userSpaceOnUse">
+                <image href="img/Vision.jpg" width="140" height="140" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#img3)" />
+          </svg>
+
+          <h2>Vision</h2>
+          <p>Nuestra visión es convertirnos en una tienda en línea de ropa reconocida por ofrecer moda moderna, accesible y de calidad para todas las personas. Buscamos inspirar confianza en nuestros clientes y ser una referencia en el comercio digital de ropa, brindando siempre una experiencia de compra fácil, rápida y satisfactoria.</p>
+          <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+        </div><!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+          <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg"
+            aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <defs>
+              <pattern id="img4" width="140" height="140" patternUnits="userSpaceOnUse">
+                <image href="img/Valores.jpg" width="140" height="140" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#img4)" />
+          </svg>
+
+          <h2>Valores</h2>
+          <ul>
+            <ol> Calidad:Ofrecer ropa bien elaborada y duradera. </ol>
+            <ol> Confianza:Brindar seguridad en cada compra. </ol>
+            <ol> Innovación:Mantenernos actualizados con las tendencias de moda. </ol>
+            <ol> Responsabilidad:Cumplir con nuestros clientes. </ol>
+            <ol> Respeto:Valorar a cada cliente y ofrecer un trato amable. </ol>
+          </ul>
+          <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+        </div><!-- /.col-lg-4 -->
+      </div><!-- /.row -->
+
+
+      <!-- START THE FEATURETTES -->
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette">
+        <div class="col-md-7">
+          <h2 class="featurette-heading">Nuestro <span class="text-muted">Fundador.</span>
+          </h2>
+          <p class="lead">El fundador de nuestra tienda en línea es Alejandro Rivera, un emprendedor apasionado por la moda y la innovación digital. Desde joven mostró interés por el diseño de ropa y el comercio electrónico, lo que lo llevó a crear esta plataforma con el objetivo de ofrecer prendas modernas y accesibles para todos. Su visión ha sido combinar estilo, calidad y tecnología para facilitar la compra de ropa desde cualquier lugar.</p>
+        </div>
+        <div class="col-md-5">
+          <svg class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" xmlns="http://www.w3.org/2000/svg" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <defs>
+              <pattern id="img5" width="500" height="500" patternUnits="userSpaceOnUse">
+                <image href="img/Fundadore.png" width="500" height="500" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#img5)" />
+          </svg>
+
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette">
+        <div class="col-md-7 order-md-2">
+          <h2 class="featurette-heading">Nuestro Equipo <span class="text-muted">De Diseñadores.</span></h2>
+          <p class="lead">El diseño de nuestras prendas está a cargo de Laura Méndez, una talentosa diseñadora de modas especializada en crear estilos modernos y cómodos. Su trabajo se enfoca en seguir las tendencias actuales sin perder la esencia de la elegancia y la originalidad. Cada colección que desarrolla busca ofrecer ropa versátil que pueda usarse en diferentes ocasiones, manteniendo siempre un equilibrio entre moda y comodidad.</p>
+        </div>
+        <div class="col-md-5 order-md-1">
+          <svg class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" xmlns="http://www.w3.org/2000/svg" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <defs>
+              <pattern id="img6" width="500" height="500" patternUnits="userSpaceOnUse">
+                <image href="img/Diseños.jpg" width="500" height="500" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#img6)" />
+          </svg>
+
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette">
+        <div class="col-md-7">
+          <h2 class="featurette-heading">Nuestro Equipo <span class="text-muted">De Marketing.</span></h2>
+          <p class="lead">Nuestro equipo de marketing está formado por profesionales creativos que se encargan de dar a conocer la marca y conectar con nuestros clientes. Ellos trabajan en estrategias de redes sociales, publicidad digital y campañas promocionales para presentar nuestras colecciones y ofertas. Su objetivo es comunicar el estilo y los valores de la tienda, logrando que más personas descubran nuestras prendas y disfruten de la experiencia de comprar en línea.</p>
+        </div>
+        <div class="col-md-5">
+          <svg class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" xmlns="http://www.w3.org/2000/svg" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <defs>
+              <pattern id="img7" width="500" height="500" patternUnits="userSpaceOnUse">
+                <image href="img/Marketing.jpg" width="500" height="500" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#img7)" />
+          </svg>
+
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <!-- /END THE FEATURETTES -->
+
+    </div><!-- /.container -->
+
+
+    <!-- FOOTER -->
+    <footer class="container">
+      <p class="float-right"><a href="#">Back to top</a></p>
+      <p>&copy; 2017-2020 Company, Inc. &middot; <a href="#">Privacy</a> &middot; <a href="#">Terms</a></p>
+    </footer>
+  </main>
+
+
+
+</body>
+
+</html>
